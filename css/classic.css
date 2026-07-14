@@ -1,0 +1,251 @@
+/* ==========================================
+   Classic Theme Storefront Styling
+   White background, dark blue navigation, serif headings
+   ========================================== */
+
+:root {
+    --classic-primary: #1e3a8a; /* Deep dark blue */
+    --classic-hover: #172554;
+    --classic-accent: #b45309;  /* Warm amber accent */
+    --classic-bg: #fdfbf7;      /* Warm white cream */
+    --classic-card-bg: #ffffff;
+    --classic-text: #1e293b;
+    --classic-muted: #64748b;
+    --classic-border: #e2e8f0;
+}
+
+body.theme-classic {
+    font-family: 'Georgia', Times, 'Times New Roman', serif;
+    background-color: var(--classic-bg);
+    color: var(--classic-text);
+}
+
+.theme-classic h1,
+.theme-classic h2,
+.theme-classic h3,
+.theme-classic h4,
+.theme-classic h5,
+.theme-classic h6 {
+    font-family: 'Georgia', Times, serif;
+    color: var(--classic-primary);
+    font-weight: bold;
+}
+
+/* Store Navigation */
+.theme-classic .store-header {
+    background-color: var(--classic-primary);
+    color: #ffffff;
+    padding: 20px 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.theme-classic .store-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.theme-classic .store-logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.theme-classic .store-nav-links {
+    display: flex;
+    list-style: none;
+    gap: 24px;
+}
+
+.theme-classic .store-nav-links a {
+    color: rgba(255, 255, 255, 0.9);
+    font-family: sans-serif;
+    font-weight: 500;
+}
+
+.theme-classic .store-nav-links a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Banner */
+.theme-classic .store-hero {
+    background-size: cover;
+    background-position: center;
+    padding: 80px 0;
+    text-align: center;
+    color: #ffffff;
+    position: relative;
+    margin-bottom: 40px;
+}
+
+.theme-classic .store-hero::before {
+    content: '';
+    position: absolute;
+    top:0; left:0; right:0; bottom:0;
+    background: rgba(30, 58, 138, 0.65); /* dark blue overlay */
+    z-index: 1;
+}
+
+.theme-classic .store-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.theme-classic .store-hero h1 {
+    color: #ffffff;
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.theme-classic .store-hero p {
+    font-size: 1.25rem;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* Category Sidebar & Products Grid */
+.theme-classic .store-layout {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.theme-classic .category-sidebar {
+    background: var(--classic-card-bg);
+    border: 1px solid var(--classic-border);
+    padding: 24px;
+    border-radius: 4px;
+}
+
+.theme-classic .category-list {
+    list-style: none;
+    margin-top: 15px;
+}
+
+.theme-classic .category-list li {
+    margin-bottom: 12px;
+}
+
+.theme-classic .category-list a {
+    color: var(--classic-text);
+    font-size: 1.05rem;
+    display: block;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-family: sans-serif;
+}
+
+.theme-classic .category-list a:hover,
+.theme-classic .category-list a.active {
+    background-color: #f1f5f9;
+    color: var(--classic-accent);
+    font-weight: 600;
+}
+
+/* Product Cards */
+.theme-classic .product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.theme-classic .product-card {
+    background-color: var(--classic-card-bg);
+    border: 1px solid var(--classic-border);
+    border-radius: 4px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.03);
+}
+
+.theme-classic .product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.06);
+}
+
+.theme-classic .product-image-wrapper {
+    height: 200px;
+    overflow: hidden;
+    background-color: #f1f5f9;
+}
+
+.theme-classic .product-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.theme-classic .product-details {
+    padding: 18px;
+}
+
+.theme-classic .product-category-label {
+    font-family: sans-serif;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: var(--classic-accent);
+    font-weight: 700;
+    margin-bottom: 8px;
+    display: inline-block;
+}
+
+.theme-classic .product-title {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+    height: 50px;
+    overflow: hidden;
+    color: var(--classic-primary);
+}
+
+.theme-classic .product-price {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--classic-text);
+    margin-bottom: 15px;
+    font-family: sans-serif;
+}
+
+.theme-classic .btn-buy {
+    width: 100%;
+    padding: 10px;
+    background-color: var(--classic-primary);
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    font-family: sans-serif;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.theme-classic .btn-buy:hover {
+    background-color: var(--classic-hover);
+}
+
+/* Footer */
+.theme-classic .store-footer {
+    background-color: var(--classic-primary);
+    color: #ffffff;
+    padding: 40px 0;
+    margin-top: 80px;
+    text-align: center;
+    font-family: sans-serif;
+}
+
+.theme-classic .store-footer a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+@media(max-width: 768px) {
+    .theme-classic .store-layout {
+        grid-template-columns: 1fr;
+    }
+}
